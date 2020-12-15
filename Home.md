@@ -6,10 +6,10 @@ This project represent a navigation game that the main goal is to collect as muc
 The game based on graph with nodes and edges that represent the route.
 The player is the Agent, ant the goal in the game is eat Pokemons scattered on the graph randomly.
 
-1.  Moves    Grade     Scenario
-2.  274       5          0
-3.  550       13         1
-4.  275       269        2
+1.  |Moves    |  Grade        |Scenario
+2.  |274      |      5            |   0
+3.  |550      | 13            | 1
+4.  |275       |  269          |      2
 5.  550	   781    3
 6.  275	   224	  4
 7.  550	   605	  5
