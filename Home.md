@@ -7,20 +7,17 @@ The game based on graph with nodes and edges that represent the route.
 The player is the Agent, ant the goal in the game is eat Pokemons scattered on the graph randomly.
 
 1. Moves Grade Scenario
-2. 274 5 0
-3. 550 13 1
-4. 275 269 2
-5. 
-550	13	1
-275	269	2
-550	781	3
-275	224	4
-550	605	5
-275	5	6
-550	26	7
-275	73	8
-548	350	9
-275	210	10
+2. 274    5     0
+3. 550   13     1
+4. 275  269     2
+5. 550	781     3
+6. 275	224	4
+7. 550	605	5
+8. 275	 5	6
+9. 550	 26	7
+10. 275	 73	8
+11. 548	 350	9
+12. 275	 210	10
 549	1496	11
 275	26	12
 549	269	13
