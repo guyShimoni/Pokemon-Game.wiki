@@ -1,5 +1,3 @@
-# wiki
-
 ## The "pokemon game"
 
 This project represent a navigation game that the main goal is to collect as much pokemons as you can by agents
